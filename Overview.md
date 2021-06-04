@@ -22,3 +22,9 @@ Versions are associated with applications. Versions represent a "build" of an ap
 
 Versions can be associated with Pact Broker versions. Pact Broker versions are typically GIT hash values, so an application's version may be semantically represented.
 
+A version contains the following properties:
+* Version Tag
+* Application
+
+
+
