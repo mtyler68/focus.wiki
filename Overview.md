@@ -14,3 +14,11 @@ Applications can be imported from Pact Broker from existing producers and consum
 Applications can also be linked to existing Pact Broker applications.
 
 Applications can also be exported to Pact Broker. This makes it easy to specify third-party applications in Focus and track integrations using Pact Broker.
+
+Applications can have dependencies on other applications that are marked by a specific version.
+
+Versions# 
+Versions are associated with applications. Versions represent a "build" of an application that is intended for deployment into an environment. It is the version that creates the mapping between an application and an environment and represents the status.
+
+Versions can be associated with Pact Broker versions. Pact Broker versions are typically GIT hash values, so an application's version may be semantically represented.
+
